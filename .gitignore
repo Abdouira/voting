@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# PHPStorm / IDE
+.idea/
+*.iml
+
+# Node (not used, but safe)
+node_modules/
+
+# PHP
+/vendor/
+
+# Uploaded files and temporary assets
+assets/uploads/
+assets/img/uploads/
+assets/tmp/
+uploads/
+*.sql
+
+# Composer (if used later)
+composer.lock
+
+# macOS
+*.DS_Store
+
+# Logs
+*.log
